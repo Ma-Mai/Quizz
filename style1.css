@@ -1,0 +1,47 @@
+ .quest{
+ 	max-width: 800px;
+ 	border-radius: 5 px;
+ 	padding: 20px;
+ 	margin: 70px ;
+ 	text-align: center;
+ 	background-color: rgb(210, 232, 241);
+ 	box-shadow: 0px 2px 10px;
+}
+h1{
+	text-align: center;
+}
+button{
+	border: none;
+	outline: none;
+	border: 1px solid;
+	border-radius: 6px;
+	display: block;
+	margin: 20px auto;
+	padding:20px 40px;
+	cursor: 25px;
+	transition: background-color 0,2s ease-in-out;
+}
+body{
+	text-align: center;
+
+}
+button:hover{
+	background-color: rgb(224, 232, 112);
+}
+.echec{
+	animation: echec 0.3s ease-in-out;
+}
+@keyframes echec {
+   0%{
+   	transform:translateX(0px);
+   }
+   33%{
+   	transform:translateX(5px);
+   }
+   66%{
+   	transform:translateX(-5px);
+   }
+   100%{
+   	transform:translateX(0px);
+   }
+}
